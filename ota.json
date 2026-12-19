@@ -1,5 +1,6 @@
 {
-  "device": "OP6546L1",
+  "device": "OPD2511",
+  "published": false,
   "latest_version_code": 2026121901,
   "major_version": "OPD2511_17.0.1.200(CN01)",
   "minor_version": "V1.1 Beta",
@@ -11,8 +12,8 @@
       "https://gitee.com/time365one/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta.zip",
       "https://github.com/time365/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta.zip"
     ],
-    "url": "https://github.com/time365/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta.zip",
-    "size": 0,
+    "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta.zip",
+    "size": 73022022,
     "sha256": ""
   }
 }
