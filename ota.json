@@ -28,8 +28,8 @@
           "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta.zip"
         ],
         "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta.zip",
-        "size": 368284,
-        "sha256": "8bbc5de5398570165e378debd085a0436105d1bf851ee0f87c97862d4f3a1dfe"
+        "size": 368272,
+        "sha256": "b707dccd93e66f3d1bb425a5820634f41c593af34ff8e985567a07ce1385c289"
       }
     },
     {
@@ -51,8 +51,8 @@
           "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta_dev_r1.zip"
         ],
         "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta_dev_r1.zip",
-        "size": 299810,
-        "sha256": "930d00da88e4ac3eef2cf020521d6f747dc9d38657ce51f6e7b68fca0b077798"
+        "size": 299802,
+        "sha256": "b2902ab6b3daba06c78166c285fe08d7ee15cb5cb52d0bbc12ca68d3f3fb13a8"
       }
     }
   ]
