@@ -1,23 +1,14 @@
 {
   "device": "OPD2511",
+  "channel": "dev",
   "published": false,
   "latest_version_code": 2026121901,
   "build_rev": 1,
-  "from_version_code": 2026121801,
   "major_version": "OPD2511_17.0.1.200(CN01)",
   "minor_version": "V1.1 Beta",
   "adapt_date": "2026-12-19",
   "latest_version_name": "OPD2511_17.0.1.200(CN01) · V1.1 Beta",
   "changelog": "系统与性能\n• 优化系统底层稳定性，修复亮灭屏及跨日场景下的偶发异常。\n• 优化温控调度策略与后台能耗管理，提升息屏待机续航表现。\n• 修复「关于本机」处理器型号显示，准确识别为骁龙 8 至尊版移动平台。\n\n手写笔与显示\n• 新增息屏手写笔速记功能，息屏时笔尖轻点屏幕即可快速拉起便签速记。\n• 优化锁屏界面刷新率策略，锁定 120Hz 兼顾流畅度与续航表现。\n• 修复手写笔磁吸充电时平板误报无线充电状态的问题。\n\n连接与交互\n• 修复插入 Type-C 有线耳机时偶发提示「配件不支持」的问题。\n• 优化小布语音唤醒的后台响应稳定性。\n• 优化「关于本机 → ROM 作者」页面卡片宽度自适应。\n• 升级系统更新组件，支持本地离线更新日志。",
-  "package": {
-    "urls": [
-      "https://gitee.com/time365one/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta.zip",
-      "https://github.com/time365/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta.zip"
-    ],
-    "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta.zip",
-    "size": 367856,
-    "sha256": "44e41d77d2462ab30c54b39858fe5ebca464ee6ab24cc0351358e64fa84908b1"
-  },
   "releases": [
     {
       "version_code": 2026121901,
@@ -33,12 +24,12 @@
       "changelog": "系统与性能\n• 优化系统底层稳定性，修复亮灭屏及跨日场景下的偶发异常。\n• 优化温控调度策略与后台能耗管理，提升息屏待机续航表现。\n• 修复「关于本机」处理器型号显示，准确识别为骁龙 8 至尊版移动平台。\n\n手写笔与显示\n• 新增息屏手写笔速记功能，息屏时笔尖轻点屏幕即可快速拉起便签速记。\n• 优化锁屏界面刷新率策略，锁定 120Hz 兼顾流畅度与续航表现。\n• 修复手写笔磁吸充电时平板误报无线充电状态的问题。\n\n连接与交互\n• 修复插入 Type-C 有线耳机时偶发提示「配件不支持」的问题。\n• 优化小布语音唤醒的后台响应稳定性。\n• 优化「关于本机 → ROM 作者」页面卡片宽度自适应。\n• 升级系统更新组件，支持本地离线更新日志。",
       "package": {
         "urls": [
-          "https://gitee.com/time365one/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta.zip",
-          "https://github.com/time365/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta.zip"
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta.zip",
+          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta.zip"
         ],
-        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta.zip",
-        "size": 367856,
-        "sha256": "44e41d77d2462ab30c54b39858fe5ebca464ee6ab24cc0351358e64fa84908b1"
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta.zip",
+        "size": 368284,
+        "sha256": "8bbc5de5398570165e378debd085a0436105d1bf851ee0f87c97862d4f3a1dfe"
       }
     },
     {
@@ -56,12 +47,12 @@
       "changelog": "系统与性能\n• 优化系统底层稳定性，修复亮灭屏及跨日场景下的偶发异常。\n• 优化温控调度策略与后台能耗管理，提升息屏待机续航表现。\n• 修复「关于本机」处理器型号显示，准确识别为骁龙 8 至尊版移动平台。\n\n手写笔与显示\n• 新增息屏手写笔速记功能，息屏时笔尖轻点屏幕即可快速拉起便签速记。\n• 优化锁屏界面刷新率策略，锁定 120Hz 兼顾流畅度与续航表现。\n• 修复手写笔磁吸充电时平板误报无线充电状态的问题。\n\n连接与交互\n• 修复插入 Type-C 有线耳机时偶发提示「配件不支持」的问题。\n• 优化小布语音唤醒的后台响应稳定性。\n• 优化「关于本机 → ROM 作者」页面卡片宽度自适应。\n• 升级系统更新组件，支持本地离线更新日志。",
       "package": {
         "urls": [
-          "https://gitee.com/time365one/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta_dev_r1.zip",
-          "https://github.com/time365/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta_dev_r1.zip"
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta_dev_r1.zip",
+          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta_dev_r1.zip"
         ],
-        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/V1.1-Beta/ota_v1.1_beta_dev_r1.zip",
-        "size": 299382,
-        "sha256": "6345666ddbb60c984987bc99cc877e7f14f3fec3a3780de1c69ba852197153a4"
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta_dev_r1.zip",
+        "size": 299810,
+        "sha256": "930d00da88e4ac3eef2cf020521d6f747dc9d38657ce51f6e7b68fca0b077798"
       }
     }
   ]
