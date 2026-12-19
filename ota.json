@@ -3,16 +3,16 @@
   "channel": "dev",
   "published": false,
   "latest_version_code": 2026121901,
-  "build_rev": 1,
+  "build_rev": 2,
   "major_version": "OPD2511_17.0.1.200(CN01)",
   "minor_version": "V1.1 Beta",
   "adapt_date": "2026-12-19",
   "latest_version_name": "OPD2511_17.0.1.200(CN01) · V1.1 Beta",
-  "changelog": "系统与性能\n• 优化系统底层稳定性，修复亮灭屏及跨日场景下的偶发异常。\n• 优化温控调度策略与后台能耗管理，提升息屏待机续航表现。\n• 修复「关于本机」处理器型号显示，准确识别为骁龙 8 至尊版移动平台。\n\n手写笔与显示\n• 新增息屏手写笔速记功能，息屏时笔尖轻点屏幕即可快速拉起便签速记。\n• 优化锁屏界面刷新率策略，锁定 120Hz 兼顾流畅度与续航表现。\n• 修复手写笔磁吸充电时平板误报无线充电状态的问题。\n\n连接与交互\n• 修复插入 Type-C 有线耳机时偶发提示「配件不支持」的问题。\n• 优化小布语音唤醒的后台响应稳定性。\n• 优化「关于本机 → ROM 作者」页面卡片宽度自适应。\n• 升级系统更新组件，支持本地离线更新日志。",
+  "changelog": "系统与性能\n• 优化系统底层稳定性，修复亮灭屏及跨日场景下的偶发异常。\n• 优化温控调度策略与后台能耗管理，提升息屏待机续航表现。\n• 修复「关于本机」处理器型号显示，准确识别为骁龙 8 至尊版移动平台。\n• 修复内存扩展档位切换（6GB / 8GB）不生效的问题。\n• 补全系统底层 SELinux 权限策略，减少后台冗余告警日志。\n\n手写笔与显示\n• 新增息屏手写笔速记功能，息屏时笔尖轻点屏幕即可快速拉起便签速记。\n• 优化锁屏界面刷新率策略，锁定 120Hz 兼顾流畅度与续航表现。\n• 修复手写笔磁吸充电时平板误报无线充电状态的问题。\n\n连接与交互\n• 修复插入 Type-C 有线耳机时偶发提示「配件不支持」的问题。\n• 修复蓝牙断开后扬声器空间音频异常接管导致抖音、B站与红果音量不一致的问题。\n• 优化平板扬声器中低段音量曲线，解决跨屏互联手机投屏外放声音偏小的问题。\n• 优化小布语音唤醒的后台响应稳定性。\n• 优化「关于本机 → ROM 作者」页面卡片宽度自适应。\n• 升级系统更新组件，支持本地离线更新日志。",
   "releases": [
     {
       "version_code": 2026121901,
-      "build_rev": 1,
+      "build_rev": 2,
       "from_version_code": 2026121801,
       "from_version_name": "V1.0 Beta",
       "type": "delta",
@@ -21,22 +21,22 @@
       "minor_version": "V1.1 Beta",
       "adapt_date": "2026-12-19",
       "version_name": "OPD2511_17.0.1.200(CN01) · V1.1 Beta",
-      "changelog": "系统与性能\n• 优化系统底层稳定性，修复亮灭屏及跨日场景下的偶发异常。\n• 优化温控调度策略与后台能耗管理，提升息屏待机续航表现。\n• 修复「关于本机」处理器型号显示，准确识别为骁龙 8 至尊版移动平台。\n\n手写笔与显示\n• 新增息屏手写笔速记功能，息屏时笔尖轻点屏幕即可快速拉起便签速记。\n• 优化锁屏界面刷新率策略，锁定 120Hz 兼顾流畅度与续航表现。\n• 修复手写笔磁吸充电时平板误报无线充电状态的问题。\n\n连接与交互\n• 修复插入 Type-C 有线耳机时偶发提示「配件不支持」的问题。\n• 优化小布语音唤醒的后台响应稳定性。\n• 优化「关于本机 → ROM 作者」页面卡片宽度自适应。\n• 升级系统更新组件，支持本地离线更新日志。",
+      "changelog": "系统与性能\n• 优化系统底层稳定性，修复亮灭屏及跨日场景下的偶发异常。\n• 优化温控调度策略与后台能耗管理，提升息屏待机续航表现。\n• 修复「关于本机」处理器型号显示，准确识别为骁龙 8 至尊版移动平台。\n• 修复内存扩展档位切换（6GB / 8GB）不生效的问题。\n• 补全系统底层 SELinux 权限策略，减少后台冗余告警日志。\n\n手写笔与显示\n• 新增息屏手写笔速记功能，息屏时笔尖轻点屏幕即可快速拉起便签速记。\n• 优化锁屏界面刷新率策略，锁定 120Hz 兼顾流畅度与续航表现。\n• 修复手写笔磁吸充电时平板误报无线充电状态的问题。\n\n连接与交互\n• 修复插入 Type-C 有线耳机时偶发提示「配件不支持」的问题。\n• 修复蓝牙断开后扬声器空间音频异常接管导致抖音、B站与红果音量不一致的问题。\n• 优化平板扬声器中低段音量曲线，解决跨屏互联手机投屏外放声音偏小的问题。\n• 优化小布语音唤醒的后台响应稳定性。\n• 优化「关于本机 → ROM 作者」页面卡片宽度自适应。\n• 升级系统更新组件，支持本地离线更新日志。",
       "package": {
         "urls": [
           "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta.zip",
           "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta.zip"
         ],
         "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta.zip",
-        "size": 368272,
-        "sha256": "b707dccd93e66f3d1bb425a5820634f41c593af34ff8e985567a07ce1385c289"
+        "size": 841377,
+        "sha256": "860a4423070694cee32d1b84a8851cd8df4c2068035b7e1d65ef707de9e6a395"
       }
     },
     {
       "version_code": 2026121901,
-      "build_rev": 1,
+      "build_rev": 2,
       "from_version_code": 2026121901,
-      "from_build_rev": 0,
+      "from_build_rev": 1,
       "from_version_name": "V1.1 Beta",
       "type": "delta",
       "published": false,
@@ -44,15 +44,15 @@
       "minor_version": "V1.1 Beta",
       "adapt_date": "2026-12-19",
       "version_name": "OPD2511_17.0.1.200(CN01) · V1.1 Beta",
-      "changelog": "系统与性能\n• 优化系统底层稳定性，修复亮灭屏及跨日场景下的偶发异常。\n• 优化温控调度策略与后台能耗管理，提升息屏待机续航表现。\n• 修复「关于本机」处理器型号显示，准确识别为骁龙 8 至尊版移动平台。\n\n手写笔与显示\n• 新增息屏手写笔速记功能，息屏时笔尖轻点屏幕即可快速拉起便签速记。\n• 优化锁屏界面刷新率策略，锁定 120Hz 兼顾流畅度与续航表现。\n• 修复手写笔磁吸充电时平板误报无线充电状态的问题。\n\n连接与交互\n• 修复插入 Type-C 有线耳机时偶发提示「配件不支持」的问题。\n• 优化小布语音唤醒的后台响应稳定性。\n• 优化「关于本机 → ROM 作者」页面卡片宽度自适应。\n• 升级系统更新组件，支持本地离线更新日志。",
+      "changelog": "系统与性能\n• 优化系统底层稳定性，修复亮灭屏及跨日场景下的偶发异常。\n• 优化温控调度策略与后台能耗管理，提升息屏待机续航表现。\n• 修复「关于本机」处理器型号显示，准确识别为骁龙 8 至尊版移动平台。\n• 修复内存扩展档位切换（6GB / 8GB）不生效的问题。\n• 补全系统底层 SELinux 权限策略，减少后台冗余告警日志。\n\n手写笔与显示\n• 新增息屏手写笔速记功能，息屏时笔尖轻点屏幕即可快速拉起便签速记。\n• 优化锁屏界面刷新率策略，锁定 120Hz 兼顾流畅度与续航表现。\n• 修复手写笔磁吸充电时平板误报无线充电状态的问题。\n\n连接与交互\n• 修复插入 Type-C 有线耳机时偶发提示「配件不支持」的问题。\n• 修复蓝牙断开后扬声器空间音频异常接管导致抖音、B站与红果音量不一致的问题。\n• 优化平板扬声器中低段音量曲线，解决跨屏互联手机投屏外放声音偏小的问题。\n• 优化小布语音唤醒的后台响应稳定性。\n• 优化「关于本机 → ROM 作者」页面卡片宽度自适应。\n• 升级系统更新组件，支持本地离线更新日志。",
       "package": {
         "urls": [
-          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta_dev_r1.zip",
-          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta_dev_r1.zip"
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta_dev_r2.zip",
+          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta_dev_r2.zip"
         ],
-        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta_dev_r1.zip",
-        "size": 299802,
-        "sha256": "b2902ab6b3daba06c78166c285fe08d7ee15cb5cb52d0bbc12ca68d3f3fb13a8"
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.1_beta_dev_r2.zip",
+        "size": 675393,
+        "sha256": "fc6f903d5184aaf48a439fda07721ee696a6e69efd720921766d944dfd345fff"
       }
     }
   ]
