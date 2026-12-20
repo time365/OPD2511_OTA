@@ -1,6 +1,6 @@
 {
   "device": "OPD2511",
-  "published": false,
+  "published": true,
   "latest_version_code": 2026121901,
   "from_version_code": 2026121801,
   "major_version": "OPD2511_17.0.1.200(CN01)",
@@ -23,7 +23,7 @@
       "from_version_code": 2026121801,
       "from_version_name": "V1.0 Beta",
       "type": "delta",
-      "published": false,
+      "published": true,
       "major_version": "OPD2511_17.0.1.200(CN01)",
       "minor_version": "V1.1 Beta",
       "adapt_date": "2026-12-19",
