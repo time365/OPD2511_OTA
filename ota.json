@@ -3,16 +3,16 @@
   "channel": "dev",
   "published": false,
   "latest_version_code": 2026122101,
-  "build_rev": 3,
+  "build_rev": 4,
   "major_version": "OPD2511_17.0.1.200(CN01)",
   "minor_version": "V1.2 Beta",
   "adapt_date": "2026-12-21",
   "latest_version_name": "OPD2511_17.0.1.200(CN01) · V1.2 Beta",
-  "changelog": "内存与流畅度优化\n• 升级内存压缩算法，同等后台驻留占用更少物理内存，为前台应用释放更多可用空间。\n• 优化运行内存与内存扩展协同策略，兼顾多应用后台留存与切换流畅度。\n• 优化内存扩展后台写回时机，改为息屏空闲阶段执行，避免亮屏多开时与前台争抢存储带宽。\n• 优化系统存储预读与缓存进程上限，提升多应用并发运行与切换跟手度。",
+  "changelog": "内存与流畅度优化\n• 优化运行内存与内存扩展协同策略，兼顾多应用后台留存与切换流畅度。\n• 优化内存扩展后台写回时机，改为息屏空闲阶段执行，避免亮屏多开时与前台争抢存储带宽。\n• 优化后台缓存进程上限与内存回收节奏，提升多应用并发运行与切换跟手度。",
   "releases": [
     {
       "version_code": 2026122101,
-      "build_rev": 3,
+      "build_rev": 4,
       "from_version_code": 2026121901,
       "from_version_name": "V1.1 Beta",
       "type": "delta",
@@ -21,22 +21,22 @@
       "minor_version": "V1.2 Beta",
       "adapt_date": "2026-12-21",
       "version_name": "OPD2511_17.0.1.200(CN01) · V1.2 Beta",
-      "changelog": "内存与流畅度优化\n• 升级内存压缩算法，同等后台驻留占用更少物理内存，为前台应用释放更多可用空间。\n• 优化运行内存与内存扩展协同策略，兼顾多应用后台留存与切换流畅度。\n• 优化内存扩展后台写回时机，改为息屏空闲阶段执行，避免亮屏多开时与前台争抢存储带宽。\n• 优化系统存储预读与缓存进程上限，提升多应用并发运行与切换跟手度。",
+      "changelog": "内存与流畅度优化\n• 优化运行内存与内存扩展协同策略，兼顾多应用后台留存与切换流畅度。\n• 优化内存扩展后台写回时机，改为息屏空闲阶段执行，避免亮屏多开时与前台争抢存储带宽。\n• 优化后台缓存进程上限与内存回收节奏，提升多应用并发运行与切换跟手度。",
       "package": {
         "urls": [
           "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip",
           "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip"
         ],
         "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip",
-        "size": 215789,
-        "sha256": "5840ecb5edf62a95c494cb82df46ca9c9a6634a242e8f1af82d8d66a8ffb56f7"
+        "size": 213756,
+        "sha256": "454a5af8c232366f89a298f7f3f8da864d64b4dbfb5cd9798c4f296a66a86a45"
       }
     },
     {
       "version_code": 2026122101,
-      "build_rev": 3,
+      "build_rev": 4,
       "from_version_code": 2026122101,
-      "from_build_rev": 2,
+      "from_build_rev": 3,
       "from_version_name": "V1.2 Beta",
       "type": "delta",
       "published": false,
@@ -44,15 +44,15 @@
       "minor_version": "V1.2 Beta",
       "adapt_date": "2026-12-21",
       "version_name": "OPD2511_17.0.1.200(CN01) · V1.2 Beta",
-      "changelog": "内存与流畅度优化\n• 升级内存压缩算法，同等后台驻留占用更少物理内存，为前台应用释放更多可用空间。\n• 优化运行内存与内存扩展协同策略，兼顾多应用后台留存与切换流畅度。\n• 优化内存扩展后台写回时机，改为息屏空闲阶段执行，避免亮屏多开时与前台争抢存储带宽。\n• 优化系统存储预读与缓存进程上限，提升多应用并发运行与切换跟手度。",
+      "changelog": "内存与流畅度优化\n• 优化运行内存与内存扩展协同策略，兼顾多应用后台留存与切换流畅度。\n• 优化内存扩展后台写回时机，改为息屏空闲阶段执行，避免亮屏多开时与前台争抢存储带宽。\n• 优化后台缓存进程上限与内存回收节奏，提升多应用并发运行与切换跟手度。",
       "package": {
         "urls": [
-          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r3.zip",
-          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r3.zip"
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r4.zip",
+          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r4.zip"
         ],
-        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r3.zip",
-        "size": 208117,
-        "sha256": "bbffc26564d5966515629a16f37c295c92b8c906a710c328e9572fdcf73875ce"
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r4.zip",
+        "size": 210722,
+        "sha256": "77549d319b2cd85758e89eae7079f7d531de5f66af1e608fee3c4fb570d91ae2"
       }
     }
   ]
