@@ -3,7 +3,7 @@
   "channel": "dev",
   "published": false,
   "latest_version_code": 2026122101,
-  "build_rev": 1,
+  "build_rev": 2,
   "major_version": "OPD2511_17.0.1.200(CN01)",
   "minor_version": "V1.2 Beta",
   "adapt_date": "2026-12-21",
@@ -12,7 +12,7 @@
   "releases": [
     {
       "version_code": 2026122101,
-      "build_rev": 1,
+      "build_rev": 2,
       "from_version_code": 2026121901,
       "from_version_name": "V1.1 Beta",
       "type": "delta",
@@ -24,12 +24,35 @@
       "changelog": "内存与流畅度优化\n• 优化运行内存与内存扩展协同策略，显著降低多任务切换时的卡顿与掉帧。\n• 优化系统低内存后台回收机制，优先保护前台及高频应用的热点数据缓存。\n• 优化内存扩展后台写回时机，改为息屏空闲阶段执行，避免亮屏多开时与前台争抢存储带宽。\n• 优化系统存储预读与缓存进程上限，提升多应用并发运行与切换跟手度。",
       "package": {
         "urls": [
-          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r1.zip",
-          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r1.zip"
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip",
+          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip"
         ],
-        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r1.zip",
-        "size": 215056,
-        "sha256": "b8a445ce15d4c04bd06cfe8c5ad8317d8a66e872f452efae6d6c4a393d573159"
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip",
+        "size": 215749,
+        "sha256": "a4f60ed6dc90efb6ffa7ee8dc6107087cdecb86fa8e570d26f7d3197371cb17e"
+      }
+    },
+    {
+      "version_code": 2026122101,
+      "build_rev": 2,
+      "from_version_code": 2026122101,
+      "from_build_rev": 1,
+      "from_version_name": "V1.2 Beta",
+      "type": "delta",
+      "published": false,
+      "major_version": "OPD2511_17.0.1.200(CN01)",
+      "minor_version": "V1.2 Beta",
+      "adapt_date": "2026-12-21",
+      "version_name": "OPD2511_17.0.1.200(CN01) · V1.2 Beta",
+      "changelog": "内存与流畅度优化\n• 优化运行内存与内存扩展协同策略，显著降低多任务切换时的卡顿与掉帧。\n• 优化系统低内存后台回收机制，优先保护前台及高频应用的热点数据缓存。\n• 优化内存扩展后台写回时机，改为息屏空闲阶段执行，避免亮屏多开时与前台争抢存储带宽。\n• 优化系统存储预读与缓存进程上限，提升多应用并发运行与切换跟手度。",
+      "package": {
+        "urls": [
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r2.zip",
+          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r2.zip"
+        ],
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r2.zip",
+        "size": 202515,
+        "sha256": "bad51139a14dfaaae60cb6eb1fdcf9b03b19fde165c6d9c828547a367b0517d3"
       }
     }
   ]
