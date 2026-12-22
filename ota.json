@@ -3,16 +3,16 @@
   "channel": "dev",
   "published": false,
   "latest_version_code": 2026122101,
-  "build_rev": 14,
+  "build_rev": 15,
   "major_version": "OPD2511_17.0.1.200(CN01)",
   "minor_version": "V1.2 Beta",
   "adapt_date": "2026-12-22",
   "latest_version_name": "OPD2511_17.0.1.200(CN01) · V1.2 Beta",
-  "changelog": "手写笔与续航优化\n• 息屏手写笔速记开关联动触控笔尖探测策略，关闭速记时不再开启息屏笔尖唤醒扫描，减少息屏待机掉电。\n\n内存与流畅度优化\n• 优化内存扩展后台写回时机与进程回收策略，提升多应用并发流畅度与跟手度。",
+  "changelog": "显示与 HDR 观感优化\n• 改用适配原厂屏幕的 HDR 亮度与动态映射策略，修复开启 HDR 后整体画面偏暗的问题，保留完整杜比视界解码与显示支持。\n\n内存与流畅度优化\n• 优化运行内存与内存扩展协同策略，兼顾多应用后台留存与切换流畅度。\n• 优化内存扩展后台写回时机，改为息屏空闲阶段执行，避免亮屏多开时与前台争抢存储带宽。\n• 优化后台缓存进程上限与内存回收节奏，提升多应用并发运行与切换跟手度。",
   "releases": [
     {
       "version_code": 2026122101,
-      "build_rev": 14,
+      "build_rev": 15,
       "from_version_code": 2026121901,
       "from_version_name": "V1.1 Beta",
       "type": "delta",
@@ -21,20 +21,20 @@
       "minor_version": "V1.2 Beta",
       "adapt_date": "2026-12-22",
       "version_name": "OPD2511_17.0.1.200(CN01) · V1.2 Beta",
-      "changelog": "手写笔与续航优化\n• 息屏手写笔速记开关联动触控笔尖探测策略，关闭速记时不再开启息屏笔尖唤醒扫描，减少息屏待机掉电。\n\n内存与流畅度优化\n• 优化内存扩展后台写回时机与进程回收策略，提升多应用并发流畅度与跟手度。",
+      "changelog": "显示与 HDR 观感优化\n• 改用适配原厂屏幕的 HDR 亮度与动态映射策略，修复开启 HDR 后整体画面偏暗的问题，保留完整杜比视界解码与显示支持。\n\n内存与流畅度优化\n• 优化运行内存与内存扩展协同策略，兼顾多应用后台留存与切换流畅度。\n• 优化内存扩展后台写回时机，改为息屏空闲阶段执行，避免亮屏多开时与前台争抢存储带宽。\n• 优化后台缓存进程上限与内存回收节奏，提升多应用并发运行与切换跟手度。",
       "package": {
         "urls": [
           "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip",
           "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip"
         ],
         "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip",
-        "size": 5581561,
-        "sha256": "8acd1c9c8d660b9999f4ad5843b7a9c26e5df51ed6d2fdb5b3247c74cbdcd3f0"
+        "size": 5581641,
+        "sha256": "3286425e2b1baf863644f41d897b2d6570c8b81daa1a45377eb8285472f369e5"
       }
     },
     {
       "version_code": 2026122101,
-      "build_rev": 14,
+      "build_rev": 15,
       "from_version_code": 2026122101,
       "from_build_rev": 13,
       "from_version_name": "V1.2 Beta",
@@ -44,15 +44,15 @@
       "minor_version": "V1.2 Beta",
       "adapt_date": "2026-12-22",
       "version_name": "OPD2511_17.0.1.200(CN01) · V1.2 Beta",
-      "changelog": "手写笔与续航优化\n• 息屏手写笔速记开关联动触控笔尖探测策略，关闭速记时不再开启息屏笔尖唤醒扫描，减少息屏待机掉电。\n\n内存与流畅度优化\n• 优化内存扩展后台写回时机与进程回收策略，提升多应用并发流畅度与跟手度。",
+      "changelog": "显示与 HDR 观感优化\n• 改用适配原厂屏幕的 HDR 亮度与动态映射策略，修复开启 HDR 后整体画面偏暗的问题，保留完整杜比视界解码与显示支持。\n\n内存与流畅度优化\n• 优化运行内存与内存扩展协同策略，兼顾多应用后台留存与切换流畅度。\n• 优化内存扩展后台写回时机，改为息屏空闲阶段执行，避免亮屏多开时与前台争抢存储带宽。\n• 优化后台缓存进程上限与内存回收节奏，提升多应用并发运行与切换跟手度。",
       "package": {
         "urls": [
-          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r14.zip",
-          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r14.zip"
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r15.zip",
+          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r15.zip"
         ],
-        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r14.zip",
-        "size": 5575164,
-        "sha256": "84bbd10ce9d4797193232fcd29511fe645300f9af2b3afd58b08183a9572265a"
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r15.zip",
+        "size": 5575244,
+        "sha256": "da6a1ecfcabf19a146728bd603e5bbebd2056c457d63e7e5b6ac71b251c3e3c0"
       }
     }
   ]
