@@ -3,16 +3,16 @@
   "channel": "dev",
   "published": false,
   "latest_version_code": 2026122101,
-  "build_rev": 15,
+  "build_rev": 16,
   "major_version": "OPD2511_17.0.1.200(CN01)",
   "minor_version": "V1.2 Beta",
   "adapt_date": "2026-12-22",
   "latest_version_name": "OPD2511_17.0.1.200(CN01) · V1.2 Beta",
-  "changelog": "手写笔与续航优化\n• 息屏手写笔速记开关联动触控笔尖探测策略，关闭速记时不再开启息屏笔尖唤醒扫描，减少息屏待机掉电。\n\n内存与流畅度优化\n• 优化内存扩展后台写回时机与进程回收策略，提升多应用并发流畅度与跟手度。",
+  "changelog": "手写笔充电状态修复\n• 修复手写笔拔掉充电后控制中心面板、设备卡片及设置页未能及时清除充电图标的问题，补全充电状态实时回调与断连卡片刷新。\n\n手写笔与续航优化\n• 息屏手写笔速记开关联动触控笔尖探测策略，关闭速记时不再开启息屏笔尖唤醒扫描，减少息屏待机掉电。\n\n内存与流畅度优化\n• 优化内存扩展后台写回时机与进程回收策略，提升多应用并发流畅度与跟手度。",
   "releases": [
     {
       "version_code": 2026122101,
-      "build_rev": 15,
+      "build_rev": 16,
       "from_version_code": 2026121901,
       "from_version_name": "V1.1 Beta",
       "type": "delta",
@@ -21,22 +21,22 @@
       "minor_version": "V1.2 Beta",
       "adapt_date": "2026-12-22",
       "version_name": "OPD2511_17.0.1.200(CN01) · V1.2 Beta",
-      "changelog": "手写笔与续航优化\n• 息屏手写笔速记开关联动触控笔尖探测策略，关闭速记时不再开启息屏笔尖唤醒扫描，减少息屏待机掉电。\n\n内存与流畅度优化\n• 优化内存扩展后台写回时机与进程回收策略，提升多应用并发流畅度与跟手度。",
+      "changelog": "手写笔充电状态修复\n• 修复手写笔拔掉充电后控制中心面板、设备卡片及设置页未能及时清除充电图标的问题，补全充电状态实时回调与断连卡片刷新。\n\n手写笔与续航优化\n• 息屏手写笔速记开关联动触控笔尖探测策略，关闭速记时不再开启息屏笔尖唤醒扫描，减少息屏待机掉电。\n\n内存与流畅度优化\n• 优化内存扩展后台写回时机与进程回收策略，提升多应用并发流畅度与跟手度。",
       "package": {
         "urls": [
           "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip",
           "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip"
         ],
         "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta.zip",
-        "size": 5581641,
-        "sha256": "3286425e2b1baf863644f41d897b2d6570c8b81daa1a45377eb8285472f369e5"
+        "size": 5582052,
+        "sha256": "a3088829d5bb2877e6378ba1c5db94e7aed9396b17054375a2a21d4fdb677901"
       }
     },
     {
       "version_code": 2026122101,
-      "build_rev": 15,
+      "build_rev": 16,
       "from_version_code": 2026122101,
-      "from_build_rev": 13,
+      "from_build_rev": 15,
       "from_version_name": "V1.2 Beta",
       "type": "delta",
       "published": false,
@@ -44,15 +44,15 @@
       "minor_version": "V1.2 Beta",
       "adapt_date": "2026-12-22",
       "version_name": "OPD2511_17.0.1.200(CN01) · V1.2 Beta",
-      "changelog": "手写笔与续航优化\n• 息屏手写笔速记开关联动触控笔尖探测策略，关闭速记时不再开启息屏笔尖唤醒扫描，减少息屏待机掉电。\n\n内存与流畅度优化\n• 优化内存扩展后台写回时机与进程回收策略，提升多应用并发流畅度与跟手度。",
+      "changelog": "手写笔充电状态修复\n• 修复手写笔拔掉充电后控制中心面板、设备卡片及设置页未能及时清除充电图标的问题，补全充电状态实时回调与断连卡片刷新。\n\n手写笔与续航优化\n• 息屏手写笔速记开关联动触控笔尖探测策略，关闭速记时不再开启息屏笔尖唤醒扫描，减少息屏待机掉电。\n\n内存与流畅度优化\n• 优化内存扩展后台写回时机与进程回收策略，提升多应用并发流畅度与跟手度。",
       "package": {
         "urls": [
-          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r15.zip",
-          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r15.zip"
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r16.zip",
+          "https://github.com/time365/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r16.zip"
         ],
-        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r15.zip",
-        "size": 5575244,
-        "sha256": "da6a1ecfcabf19a146728bd603e5bbebd2056c457d63e7e5b6ac71b251c3e3c0"
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_v1.2_beta_dev_r16.zip",
+        "size": 3398595,
+        "sha256": "a8c4afba9b2f37be51d926d9b6ea9c9a8b87d58a1b86db31003fa81c7d96ae93"
       }
     }
   ]
