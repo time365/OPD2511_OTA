@@ -3,7 +3,7 @@
 本分支专用于 **开发者 OPPO 账号** 的内测与修订版迭代，普通用户永远只读取 main 分支正式清单。
 
 - **当前内测版本**：OPD2511_17.0.2.300(CN01) · V1.1 Beta（2026122701）
-- **升级方式**：7 分区全量包（支持 `V1.0 Beta` / `V1.1 Beta` 一步直达，`from_version_codes: [2026121801, 2026121901]`）
-- **安装包大小**：8.14 GiB（`8,740,677,114 B`，SHA-256：`2f2bbd9af9f0f0a28722096ecad5ab9e10bfb48f0c41c07e5491f78cbfcdd357`）
-- **下载链接**：待补充（超过 GitHub 2 GB / Gitee 100 MB 限制，需托管至外部直链/对象存储）
+- **适用底包**：V1.1 Beta（2026121901）
+- **安装包大小**：2.94 GiB（7 分区增量更新包，`3,156,613,884 B`，SHA-256：`fab9e522356eb770bf0e2edc3a033bd90a61863bd8a09d9b69451402428ec673`）
+- **下载链接**：https://cnb.cool/time365one/OPD2511_OTA/-/releases/download/dev-staging/ota_17.0.2.300_from_v1.1.zip（已通过匿名 `HTTP 206` + `CrAU@4096` 校验）
 - **历史记录**：已保留 2 条 `OPD2511_17.0.1.200(CN01) · V1.1 Beta` 的 `dev-staging` 历史发布记录（`releases[]` 共 3 条）
