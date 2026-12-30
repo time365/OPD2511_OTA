@@ -2,12 +2,12 @@
   "device": "OPD2511",
   "channel": "dev",
   "published": false,
-  "latest_version_code": 2026122901,
+  "latest_version_code": 2026123001,
   "major_version": "OPD2511_17.0.2.300(CN01)",
-  "minor_version": "V1.2 Beta",
+  "minor_version": "V1.3 Beta",
   "adapt_date": "2026-12-30",
-  "latest_version_name": "OPD2511_17.0.2.300(CN01) · V1.2 Beta",
-  "changelog": "──── @北小鸟 ────\n音频与蓝牙\n• 修复四扬声器仅底部两颗发声的问题，实现四扬声器全响且上下左右声道完全对齐\n• 修复扬声器杜比全景声场景模式与 10 段均衡器重启后消失的问题，完整保留蓝牙耳机空间音频\n• 修复蓝牙 LHDC V5 48/96/192 kHz 播放卡顿爆音、视频音画延迟及杜比切空间音频偶发无声快进的问题\n• 修复蓝牙空间音频头部追踪失效与滞后，启用杜比耳机空间虚拟化与平滑头追过渡效果\n\n显示与画面\n• 修复「专业 / 自然 / 鲜明」屏幕色彩模式校色，解决 HDR 视频发灰发白问题\n• 打通真硬件背光 HDR 动态提亮（EDR）并修复播放器手势调光，同步恢复原厂 741 nit 常规亮度安全上限（HDR 峰值保留至 782 nit）\n\n交互与识别\n• 优化人脸解锁活体识别策略与冷启动速度，显著改善戴眼镜、横屏及偏暗环境下的识别成功率与解锁耗时\n• 屏蔽插入充电器时误弹「仅充电 / 反向充电」提示框（不影响连接电脑传文件及 OTG 外设）\n• 优化智能刷新率策略（去除 90 Hz 档位并保留 60 / 120 / 144 Hz），修复高频应用内手写笔偶发断触问题\n• 整合联想手写笔 Pro 2 完整按键映射、笔帽自定义及书写触觉反馈底层方案\n\n──── @one_on_e ────\n系统与功能\n• 新增联想手写笔双型号自动适配：Tab Pen Plus 保留原版笔身设置，Tab Pen Pro 2 自动解锁全功能按键、笔帽自定义及书写触觉反馈\n• 新增屏幕碰一碰互传适配，联动系统「连接与共享 → 一碰互联」总开关并内置触碰灵敏度与冷却时间设置\n• 修复系统手势组件与手写笔桥接服务被旧模块残留禁用导致「双击亮屏与息屏」开关回弹失效的问题，开机自动恢复并兼容 ColorOS 17 新双击键值\n• 修复系统更新在下载与安装阶段不显示安装包大小的问题\n\n特别致谢\n• 特别感谢 @北小鸟 提供的修复模块与底层调优方案，本次更新中四扬声器、屏幕色彩与 HDR、人脸解锁、蓝牙 LHDC/空间音频及手写笔适配均由其贡献的模块整合而来",
+  "latest_version_name": "OPD2511_17.0.2.300(CN01) · V1.3 Beta",
+  "changelog": "系统与续航\n• 优化蓝牙后台诊断与异常上报策略，减少蓝牙后台日志与唤醒开销\n• 优化触控与插件相关日志输出，减少系统运行时的无效日志刷屏\n• 补齐音频播放相关的系统权限配置，进一步减少后台权限告警",
   "releases": [
     {
       "version_code": 2026121901,
@@ -94,6 +94,27 @@
       },
       "from_version_code": 2026122701,
       "from_version_name": "V1.1 Beta"
+    },
+    {
+      "version_code": 2026123001,
+      "type": "delta",
+      "published": false,
+      "major_version": "OPD2511_17.0.2.300(CN01)",
+      "minor_version": "V1.3 Beta",
+      "adapt_date": "2026-12-30",
+      "version_name": "OPD2511_17.0.2.300(CN01) · V1.3 Beta",
+      "changelog": "系统与续航\n• 优化蓝牙后台诊断与异常上报策略，减少蓝牙后台日志与唤醒开销\n• 优化触控与插件相关日志输出，减少系统运行时的无效日志刷屏\n• 补齐音频播放相关的系统权限配置，进一步减少后台权限告警",
+      "package": {
+        "urls": [
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev.zip",
+          "https://cnb.cool/time365one/OPD2511_OTA/-/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev.zip"
+        ],
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev.zip",
+        "size": 794061,
+        "sha256": "0e1ad1df1bf84756821ffbeea9f61c77c0cd87749293008347babf749a9dd1ef"
+      },
+      "from_version_code": 2026122901,
+      "from_version_name": "V1.2 Beta"
     }
   ]
 }
