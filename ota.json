@@ -89,8 +89,8 @@
           "https://cnb.cool/time365one/OPD2511_OTA/-/releases/download/dev-staging/ota_17.0.2.300_v1.2_beta.zip"
         ],
         "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.2_beta.zip",
-        "size": 64497521,
-        "sha256": "383877bd28ec4ed877661b291ac74a25180739b6332a82b7a1ddeb6cecc39898"
+        "size": 64497821,
+        "sha256": "83452b8e44cc839d780cf82d2961ff752e062ce74ad252ce722e251441a65c85"
       },
       "build_rev": 1,
       "from_version_code": 2026122701,
@@ -111,8 +111,8 @@
           "https://cnb.cool/time365one/OPD2511_OTA/-/releases/download/dev-staging/ota_17.0.2.300_v1.2_beta_dev_r1.zip"
         ],
         "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.2_beta_dev_r1.zip",
-        "size": 63938579,
-        "sha256": "9cc4d96dc8436625cd3e81eea4a979a0855591ae97d1dfd2b583902d32357f6c"
+        "size": 63938879,
+        "sha256": "12f3682dccffd25a28ef60787eec7da510fc3e212aa3d40097e97da3dc823adb"
       },
       "build_rev": 1,
       "from_build_rev": 0,
