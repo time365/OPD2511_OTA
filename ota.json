@@ -7,7 +7,7 @@
   "minor_version": "V1.3 Beta",
   "adapt_date": "2026-12-30",
   "latest_version_name": "OPD2511_17.0.2.300(CN01) · V1.3 Beta",
-  "changelog": "系统与续航\n• 优化蓝牙后台诊断与异常上报策略，减少蓝牙后台日志与唤醒开销\n• 优化触控与插件相关日志输出，减少系统运行时的无效日志刷屏\n• 补齐音频播放相关的系统权限配置，进一步减少后台权限告警",
+  "changelog": "系统与续航\n• 优化屏幕一碰互联的传感器调度与记录方式，显著降低亮屏后台负载与频繁写盘\n• 优化蓝牙后台诊断与异常上报策略，减少蓝牙后台日志与唤醒开销\n• 优化触控与插件相关日志输出，减少系统运行时的无效日志刷屏\n• 优化存储读取缓冲策略，减少后台内存回收压力，提升日常流畅度\n• 精简冗余后台统计与反复失败的定时任务，进一步降低后台唤醒\n• 补齐音频播放相关的系统权限配置，进一步减少后台权限告警",
   "releases": [
     {
       "version_code": 2026121901,
@@ -103,15 +103,15 @@
       "minor_version": "V1.3 Beta",
       "adapt_date": "2026-12-30",
       "version_name": "OPD2511_17.0.2.300(CN01) · V1.3 Beta",
-      "changelog": "系统与续航\n• 优化蓝牙后台诊断与异常上报策略，减少蓝牙后台日志与唤醒开销\n• 优化触控与插件相关日志输出，减少系统运行时的无效日志刷屏\n• 补齐音频播放相关的系统权限配置，进一步减少后台权限告警",
+      "changelog": "系统与续航\n• 优化屏幕一碰互联的传感器调度与记录方式，显著降低亮屏后台负载与频繁写盘\n• 优化蓝牙后台诊断与异常上报策略，减少蓝牙后台日志与唤醒开销\n• 优化触控与插件相关日志输出，减少系统运行时的无效日志刷屏\n• 优化存储读取缓冲策略，减少后台内存回收压力，提升日常流畅度\n• 精简冗余后台统计与反复失败的定时任务，进一步降低后台唤醒\n• 补齐音频播放相关的系统权限配置，进一步减少后台权限告警",
       "package": {
         "urls": [
           "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev.zip",
           "https://cnb.cool/time365one/OPD2511_OTA/-/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev.zip"
         ],
         "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev.zip",
-        "size": 794061,
-        "sha256": "0e1ad1df1bf84756821ffbeea9f61c77c0cd87749293008347babf749a9dd1ef"
+        "size": 824700,
+        "sha256": "c3ec3f104ba9c96fcb4adde9c58b22ca8dd5d5f3f905ddd10e50132309166088"
       },
       "from_version_code": 2026122901,
       "from_version_name": "V1.2 Beta"
