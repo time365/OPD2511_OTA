@@ -120,8 +120,8 @@
           "https://cnb.cool/time365one/OPD2511_OTA/-/releases/download/V1.3-Beta/ota_17.0.2.300_v1.3_beta.zip"
         ],
         "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/V1.3-Beta/ota_17.0.2.300_v1.3_beta.zip",
-        "size": 20107507,
-        "sha256": "31a1db0afe8e5990c4627b18c6d92a5b3cc9f4395f08faa7c9b8d2a967b3cbce"
+        "size": 20107781,
+        "sha256": "a16f2f62ab38800a795d7f0a185edeb5648612817d017f3431780c7ac985c840"
       },
       "from_version_code": 2026122901,
       "from_version_name": "V1.2 Beta"
