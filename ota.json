@@ -83,7 +83,7 @@
     {
       "version_code": 2026123001,
       "type": "delta",
-      "published": false,
+      "published": true,
       "major_version": "OPD2511_17.0.2.300(CN01)",
       "minor_version": "V1.3 Beta",
       "adapt_date": "2026-12-31",
