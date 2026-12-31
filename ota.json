@@ -125,6 +125,29 @@
       },
       "from_version_code": 2026122901,
       "from_version_name": "V1.2 Beta"
+    },
+    {
+      "version_code": 2026123001,
+      "type": "delta",
+      "published": false,
+      "major_version": "OPD2511_17.0.2.300(CN01)",
+      "minor_version": "V1.3 Beta",
+      "adapt_date": "2026-12-31",
+      "version_name": "OPD2511_17.0.2.300(CN01) · V1.3 Beta",
+      "changelog": "手写笔功耗测试（Dev r7）\n• 修复联想 Tab Pen Plus 在 V1.3 Beta 静置掉电偏快的问题：在蓝牙连上第 8.5 秒（避开笔端第 5 秒高速间隔协商）自动下发标准 BLE 低功耗连接参数（CONNECTION_PRIORITY_LOW_POWER，120ms / latency=2），等待 1 秒确认协商生效后即释放 GATT，兼顾 0 常驻 GATT 与 ≤0.8%/h 低功耗待机\n\n基于 V1.3 Beta\n• 完整保留 V1.3 Beta 全部系统续航优化、联想手写笔固件在线检查与双型号适配",
+      "package": {
+        "urls": [
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r7.zip",
+          "https://cnb.cool/time365one/OPD2511_OTA/-/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r7.zip"
+        ],
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r7.zip",
+        "size": 3779960,
+        "sha256": "e165d6234585b9eee73339b4d7178680017c0858d75a0e84438190eb0c8d4445"
+      },
+      "build_rev": 7,
+      "from_build_rev": 0,
+      "from_version_code": 2026123001,
+      "from_version_name": "V1.3 Beta"
     }
   ]
 }
