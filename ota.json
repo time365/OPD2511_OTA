@@ -171,6 +171,29 @@
       "from_build_rev": 7,
       "from_version_code": 2026123001,
       "from_version_name": "V1.3 Beta"
+    },
+    {
+      "version_code": 2026123001,
+      "type": "delta",
+      "published": false,
+      "major_version": "OPD2511_17.0.2.300(CN01)",
+      "minor_version": "V1.3 Beta",
+      "adapt_date": "2027-01-01",
+      "version_name": "OPD2511_17.0.2.300(CN01) · V1.3 Beta",
+      "changelog": "手写笔\n• 提升手写笔后台服务常驻稳定性，修复息屏超时自动休眠与亮屏自动回连可能失效的问题\n• 修复手写笔电量与状态同步滞后的问题，进一步提升待机体验\n• 优化手写笔固件检查与后台连接协调，减少重复建连并提升版本状态刷新即时性",
+      "package": {
+        "urls": [
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r9.zip",
+          "https://cnb.cool/time365one/OPD2511_OTA/-/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r9.zip"
+        ],
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r9.zip",
+        "size": 634392,
+        "sha256": "9158623318c9f0015ec016968ecb1e8e6fbc047e2621fc6e2a9cf21ed87a1efe"
+      },
+      "build_rev": 9,
+      "from_build_rev": 8,
+      "from_version_code": 2026123001,
+      "from_version_name": "V1.3 Beta"
     }
   ]
 }
