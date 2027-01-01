@@ -194,6 +194,29 @@
       "from_build_rev": 8,
       "from_version_code": 2026123001,
       "from_version_name": "V1.3 Beta"
+    },
+    {
+      "version_code": 2026123001,
+      "type": "delta",
+      "published": false,
+      "major_version": "OPD2511_17.0.2.300(CN01)",
+      "minor_version": "V1.3 Beta",
+      "adapt_date": "2027-01-01",
+      "version_name": "OPD2511_17.0.2.300(CN01) · V1.3 Beta",
+      "changelog": "手写笔\n• 优化联想手写笔息屏速记触发灵敏度，按已连接笔型号自动匹配触控参数，兼顾不同型号手写笔体验\n• 修复切换「息屏速记」开关后首次点触状态同步延迟的问题",
+      "package": {
+        "urls": [
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r10.zip",
+          "https://cnb.cool/time365one/OPD2511_OTA/-/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r10.zip"
+        ],
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r10.zip",
+        "size": 220568,
+        "sha256": "d5752bd84b7211ea5b5de813839a4bca92cb45728a4e75550025da0e7ec2f0e2"
+      },
+      "build_rev": 10,
+      "from_build_rev": 9,
+      "from_version_code": 2026123001,
+      "from_version_name": "V1.3 Beta"
     }
   ]
 }
