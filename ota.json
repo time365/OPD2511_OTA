@@ -240,6 +240,29 @@
       "from_build_rev": 10,
       "from_version_code": 2026123001,
       "from_version_name": "V1.3 Beta"
+    },
+    {
+      "version_code": 2026123001,
+      "type": "delta",
+      "published": false,
+      "major_version": "OPD2511_17.0.2.300(CN01)",
+      "minor_version": "V1.3 Beta",
+      "adapt_date": "2027-01-01",
+      "version_name": "OPD2511_17.0.2.300(CN01) · V1.3 Beta",
+      "changelog": "手写笔\n• 整合重构手写笔服务与固件更新组件，精简体积与内存占用，减少后台重复连接并提升固件信息刷新速度\n• 优化手写笔待机功耗，支持连接后自动进入低功耗待机与息屏超时深度休眠、亮屏自动回连，改善静置掉电偏快问题\n• 提升手写笔后台服务常驻稳定性，修复息屏自动休眠偶发失效及电量、状态同步滞后的问题\n• 优化息屏速记触发灵敏度，按已连接手写笔型号自动匹配触控参数，兼顾不同型号手写笔的使用体验\n• 修复关闭「息屏速记」开关后息屏轻点仍会触发速记或误唤醒屏幕的问题，确保开关状态实时联动生效\n• 修复手写笔服务整合后二代手写笔书写与按键触觉反馈、震动预览及断连状态同步异常的问题",
+      "package": {
+        "urls": [
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r12.zip",
+          "https://cnb.cool/time365one/OPD2511_OTA/-/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r12.zip"
+        ],
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.3_beta_dev_r12.zip",
+        "size": 2419907,
+        "sha256": "f7b715a45fddff482780fec62331f7c0aa24f3130d2ff7d49622164175b00d4e"
+      },
+      "build_rev": 12,
+      "from_build_rev": 11,
+      "from_version_code": 2026123001,
+      "from_version_name": "V1.3 Beta"
     }
   ]
 }
