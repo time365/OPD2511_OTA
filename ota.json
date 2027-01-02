@@ -122,6 +122,27 @@
       },
       "from_version_code": 2026123001,
       "from_version_name": "V1.3 Beta"
+    },
+    {
+      "version_code": 2027010202,
+      "type": "delta",
+      "published": false,
+      "major_version": "OPD2511_17.0.2.300(CN01)",
+      "minor_version": "V1.5 Beta",
+      "adapt_date": "2027-01-02",
+      "version_name": "OPD2511_17.0.2.300(CN01) · V1.5 Beta",
+      "changelog": "续航与蓝牙优化\n• 优化蓝牙底层质量上报策略，消除周期性异常报告与串口高频唤醒，降低日常及息屏待机时的蓝牙功耗\n• 优化小布语音唤醒息屏功耗策略，息屏后彻底停止并释放高功耗语音唤醒录音链路，亮屏自动恢复\n\n手写笔优化\n• 优化手写笔固件信息读取后的蓝牙连接参数恢复逻辑，读取完毕后自动恢复低功耗连接间隔，避免手动检查固件后手写笔待机掉电加快\n• 将手写笔长按抬笔结束与 30 秒超时状态机整合至系统框架原生触控监听，移除独立常驻后台守护进程",
+      "package": {
+        "urls": [
+          "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.5_beta.zip",
+          "https://cnb.cool/time365one/OPD2511_OTA/-/releases/download/dev-staging/ota_17.0.2.300_v1.5_beta.zip"
+        ],
+        "url": "https://gitee.com/time365one/OPD2511_OTA/releases/download/dev-staging/ota_17.0.2.300_v1.5_beta.zip",
+        "size": 22344038,
+        "sha256": "fba043b5938c04f1c91cdadf68c93a060f5abb63a4a76137e10ea5f3d1d0e907"
+      },
+      "from_version_code": 2027010201,
+      "from_version_name": "V1.4 Beta"
     }
   ]
 }
